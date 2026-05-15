@@ -1,0 +1,750 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bellsar — Laboratorio de Análisis Clínicos | Mendoza</title>
+  <meta name="description" content="18 años cuidando tu salud en Mendoza. Laboratorio de análisis clínicos fundado por Analía Belelli y Cecilia Sarmiento. Más de 100.000 pacientes atendidos. Pedí tu turno por WhatsApp.">
+  <meta name="theme-color" content="#FEF6EB">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Bellsar — Laboratorio de Análisis Clínicos">
+  <meta property="og:description" content="18 años cuidando tu salud en Mendoza. Pedí tu turno por WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+
+  <!-- Preload hero image -->
+  <link rel="preload" as="image" href="assets/img/lab-microscope.jpg" fetchpriority="high">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&family=Oswald:wght@400;500;600&family=Lato:wght@300;400;600&display=swap">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css?v=20260514">
+</head>
+<body>
+
+<!-- Skip link -->
+<a class="skip-link" href="#main">Ir al contenido</a>
+
+<!-- ════════════════════════════════════════════════════════════
+     SPLASH
+     ════════════════════════════════════════════════════════════ -->
+<div class="splash" data-splash aria-hidden="true">
+  <!-- Simplified logo for splash -->
+  <svg class="splash-logo" viewBox="0 0 220 65" xmlns="http://www.w3.org/2000/svg" aria-label="Bellsar">
+    <!-- "Be" in teal -->
+    <text x="0" y="48" font-family="Montserrat,sans-serif" font-weight="900" font-size="46" fill="#6BC6BD">Be</text>
+    <!-- Test tube "l" 1 -->
+    <g transform="translate(89, 5)">
+      <rect x="0" y="0" width="14" height="3" rx="1.5" fill="#6BC6BD"/>
+      <rect x="2" y="2" width="10" height="32" rx="2" fill="none" stroke="#6BC6BD" stroke-width="2.2"/>
+      <rect x="4" y="24" width="6" height="8" rx="1" fill="#6BC6BD" opacity="0.35"/>
+      <path d="M2,34 Q7,42 12,34" fill="#6BC6BD"/>
+    </g>
+    <!-- Test tube "l" 2 -->
+    <g transform="translate(107, 5)">
+      <rect x="0" y="0" width="14" height="3" rx="1.5" fill="#6BC6BD"/>
+      <rect x="2" y="2" width="10" height="32" rx="2" fill="none" stroke="#6BC6BD" stroke-width="2.2"/>
+      <rect x="4" y="20" width="6" height="12" rx="1" fill="#6BC6BD" opacity="0.35"/>
+      <path d="M2,34 Q7,42 12,34" fill="#6BC6BD"/>
+    </g>
+    <!-- "sar" in amarillo -->
+    <text x="124" y="48" font-family="Montserrat,sans-serif" font-weight="900" font-size="46" fill="#FFC639">sar</text>
+    <!-- laboratorio -->
+    <text x="4" y="62" font-family="Georgia,serif" font-style="italic" font-size="12" fill="#6BC6BD" opacity="0.8" letter-spacing="2">laboratorio</text>
+  </svg>
+  <div class="splash-dots" role="status" aria-label="Cargando...">
+    <div class="splash-dot"></div>
+    <div class="splash-dot"></div>
+    <div class="splash-dot"></div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     NAVIGATION
+     ════════════════════════════════════════════════════════════ -->
+<nav class="nav" id="nav" role="navigation" aria-label="Navegación principal">
+  <a class="nav-logo" href="#inicio" aria-label="Bellsar Laboratorio — Inicio">
+    <span class="nav-logo-text">
+      <span class="logo-bell">Be</span><!--
+      --><svg class="logo-tubes" viewBox="0 0 28 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- Tube 1 -->
+        <g transform="translate(0,0)">
+          <rect x="1" y="0" width="11" height="2.5" rx="1.2" fill="#6BC6BD"/>
+          <rect x="2.5" y="2" width="8" height="28" rx="1.5" fill="none" stroke="#6BC6BD" stroke-width="1.8"/>
+          <rect x="4" y="22" width="5" height="7" rx="1" fill="#6BC6BD" opacity="0.35"/>
+          <path d="M2.5,30 Q6.5,38 10.5,30" fill="#6BC6BD"/>
+        </g>
+        <!-- Tube 2 -->
+        <g transform="translate(15,0)">
+          <rect x="1" y="0" width="11" height="2.5" rx="1.2" fill="#6BC6BD"/>
+          <rect x="2.5" y="2" width="8" height="28" rx="1.5" fill="none" stroke="#6BC6BD" stroke-width="1.8"/>
+          <rect x="4" y="18" width="5" height="11" rx="1" fill="#6BC6BD" opacity="0.35"/>
+          <path d="M2.5,30 Q6.5,38 10.5,30" fill="#6BC6BD"/>
+        </g>
+      </svg><!--
+      --><span class="logo-sar">sar</span>
+    </span>
+    <span class="nav-logo-sub">laboratorio</span>
+  </a>
+
+  <ul class="nav-links" role="list">
+    <li><a class="nav-link" href="#nosotras">Nosotras</a></li>
+    <li><a class="nav-link" href="#servicios">Servicios</a></li>
+    <li><a class="nav-link" href="#porque">¿Por qué elegirnos?</a></li>
+    <li><a class="nav-link" href="#contacto">Contacto</a></li>
+  </ul>
+
+  <a class="btn btn-teal nav-cta" href="https://wa.me/5492616848730" target="_blank" rel="noopener noreferrer" aria-label="Pedir turno por WhatsApp">
+    <svg class="icon-wa" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 0 5.4 0 12a11.9 11.9 0 0 0 1.6 6L0 24l6.3-1.6A11.9 11.9 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5zM12 22c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7.9.9-3.6-.2-.4A10 10 0 0 1 2 12C2 6.5 6.5 2 12 2s10 4.5 10 10-4.5 10-10 10zm5.5-7.5c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.1.2-.3.2-.6.1A7.6 7.6 0 0 1 9 11.6c-.2-.3 0-.5.2-.6.1-.1.3-.3.4-.5.1-.1.2-.3.1-.5 0-.2-.7-1.7-.9-2.3-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.5c.1.2 1.8 2.7 4.3 3.8.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.5.2-1 .1-1.1-.1-.1-.3-.2-.6-.3z" fill="currentColor"/></svg>
+    Pedí tu turno
+  </a>
+
+  <button class="nav-hamburger" aria-label="Menú" aria-expanded="false" aria-controls="nav-mobile">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile menu -->
+<div class="nav-mobile" id="nav-mobile" role="dialog" aria-label="Menú de navegación" aria-modal="true">
+  <ul role="list">
+    <li><a class="nav-mobile-link" href="#nosotras">Nosotras</a></li>
+    <li><a class="nav-mobile-link" href="#servicios">Servicios</a></li>
+    <li><a class="nav-mobile-link" href="#porque">¿Por qué elegirnos?</a></li>
+    <li><a class="nav-mobile-link" href="#contacto">Contacto</a></li>
+  </ul>
+  <a class="btn btn-teal nav-mobile-wa" href="https://wa.me/5492616848730" target="_blank" rel="noopener noreferrer">
+    <svg class="icon-wa" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 0 5.4 0 12a11.9 11.9 0 0 0 1.6 6L0 24l6.3-1.6A11.9 11.9 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5zM12 22c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7.9.9-3.6-.2-.4A10 10 0 0 1 2 12C2 6.5 6.5 2 12 2s10 4.5 10 10-4.5 10-10 10zm5.5-7.5c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.1.2-.3.2-.6.1A7.6 7.6 0 0 1 9 11.6c-.2-.3 0-.5.2-.6.1-.1.3-.3.4-.5.1-.1.2-.3.1-.5 0-.2-.7-1.7-.9-2.3-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.5c.1.2 1.8 2.7 4.3 3.8.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.5.2-1 .1-1.1-.1-.1-.3-.2-.6-.3z" fill="currentColor"/></svg>
+    Pedí tu turno
+  </a>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     MAIN
+     ════════════════════════════════════════════════════════════ -->
+<main id="main">
+
+  <!-- ── HERO ────────────────────────────────────────────────── -->
+  <section class="hero" id="inicio" aria-label="Bienvenida">
+    <!-- Animated blobs -->
+    <div class="hero-blobs" aria-hidden="true">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Brand visual decorations — each layer moves at different speed with cursor -->
+    <div class="hero-deco" aria-hidden="true">
+
+      <!-- Molecular chain (cadena de anillos hexagonales) — mid-speed -->
+      <div class="hero-deco-item deco-molecules-wrap" data-depth="2.0">
+        <svg class="deco-molecules" viewBox="0 0 260 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="67,89 98,107 98,143 67,161 36,143 36,107" stroke="currentColor" stroke-width="1.8"/>
+          <polygon points="129,89 160,107 160,143 129,161 98,143 98,107" stroke="currentColor" stroke-width="1.8"/>
+          <polygon points="191,89 222,107 222,143 191,161 160,143 160,107" stroke="currentColor" stroke-width="1.8"/>
+          <polygon points="98,35 129,53 129,89 98,107 67,89 67,53" stroke="currentColor" stroke-width="1.8"/>
+          <polygon points="129,103 150,114 150,136 129,147 108,136 108,114" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+          <line x1="67" y1="89" x2="67" y2="67" stroke="currentColor" stroke-width="1.8"/>
+          <line x1="36" y1="107" x2="14" y2="95" stroke="currentColor" stroke-width="1.8"/>
+          <line x1="36" y1="143" x2="14" y2="155" stroke="currentColor" stroke-width="1.8"/>
+          <line x1="67" y1="161" x2="67" y2="183" stroke="currentColor" stroke-width="1.8"/>
+          <line x1="191" y1="89" x2="191" y2="67" stroke="currentColor" stroke-width="1.8"/>
+          <line x1="222" y1="107" x2="244" y2="95" stroke="currentColor" stroke-width="1.8"/>
+          <line x1="222" y1="143" x2="244" y2="155" stroke="currentColor" stroke-width="1.8"/>
+          <line x1="191" y1="161" x2="191" y2="183" stroke="currentColor" stroke-width="1.8"/>
+          <line x1="98" y1="35" x2="98" y2="13" stroke="currentColor" stroke-width="1.8"/>
+          <line x1="67" y1="53" x2="45" y2="41" stroke="currentColor" stroke-width="1.8"/>
+          <line x1="129" y1="53" x2="151" y2="41" stroke="currentColor" stroke-width="1.8"/>
+          <circle cx="67" cy="67" r="2.5" fill="currentColor"/>
+          <circle cx="14" cy="95" r="2.5" fill="currentColor"/>
+          <circle cx="14" cy="155" r="2.5" fill="currentColor"/>
+          <circle cx="67" cy="183" r="2.5" fill="currentColor"/>
+          <circle cx="191" cy="67" r="2.5" fill="currentColor"/>
+          <circle cx="244" cy="95" r="2.5" fill="currentColor"/>
+          <circle cx="244" cy="155" r="2.5" fill="currentColor"/>
+          <circle cx="191" cy="183" r="2.5" fill="currentColor"/>
+          <circle cx="98" cy="13" r="2.5" fill="currentColor"/>
+          <circle cx="45" cy="41" r="2.5" fill="currentColor"/>
+          <circle cx="151" cy="41" r="2.5" fill="currentColor"/>
+        </svg>
+      </div>
+
+      <!-- Matraz Erlenmeyer — slow parallax -->
+      <div class="hero-deco-item deco-flask-wrap" data-depth="0.8">
+        <svg class="deco-flask" viewBox="0 0 50 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M17,4 L33,4 L33,26 L48,68 L2,68 L17,26 Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          <line x1="19" y1="13" x2="31" y2="13" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="19" y1="20" x2="31" y2="20" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M6,56 L44,56 L48,68 L2,68 Z" fill="currentColor" opacity="0.2"/>
+          <circle cx="25" cy="2" r="2" fill="currentColor"/>
+        </svg>
+      </div>
+
+      <!-- Puntos flotantes — fast parallax (efecto espacial) -->
+      <div class="hero-deco-item deco-dots-wrap" data-depth="2.8">
+        <svg class="deco-dots" viewBox="0 0 600 500" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="52" cy="88" r="5"/><circle cx="148" cy="190" r="3"/><circle cx="320" cy="48" r="7"/>
+          <circle cx="482" cy="140" r="4"/><circle cx="548" cy="360" r="5"/><circle cx="78" cy="408" r="4"/>
+          <circle cx="244" cy="428" r="3"/><circle cx="375" cy="285" r="5"/><circle cx="458" cy="460" r="3"/>
+          <circle cx="118" cy="292" r="6"/><circle cx="508" cy="58" r="4"/><circle cx="288" cy="340" r="3"/>
+          <circle cx="42" cy="240" r="3"/><circle cx="560" cy="220" r="6"/>
+        </svg>
+      </div>
+
+      <!-- Anillo grande de fondo — very slow -->
+      <div class="hero-deco-item deco-ring-wrap" data-depth="0.3">
+        <div class="deco-ring"></div>
+      </div>
+
+      <!-- Anillo pequeño — slow -->
+      <div class="hero-deco-item deco-ring2-wrap" data-depth="0.6">
+        <div class="deco-ring deco-ring-sm"></div>
+      </div>
+
+    </div>
+
+    <div class="container">
+      <!-- Content -->
+      <div class="hero-content">
+        <div class="hero-kicker reveal">
+          <div class="hero-kicker-dot" aria-hidden="true"></div>
+          <span class="label">Mendoza · Desde 2007</span>
+        </div>
+
+        <h1 class="hero-title reveal" data-delay="1">
+          <span class="year-accent">18 años</span><br>
+          cuidando<br>
+          tu <em>salud.</em>
+        </h1>
+
+        <p class="hero-subtitle reveal" data-delay="2">
+          Más de 100.000 pacientes confían en nosotras.
+          Resultados confiables, atención humana, tecnología de punta.
+        </p>
+
+        <!-- Stats -->
+        <div class="hero-stats reveal" data-delay="3">
+          <div class="stat-item">
+            <div class="stat-value">
+              <span data-count="100000">100.000</span>
+              <span class="stat-suffix">+</span>
+            </div>
+            <div class="stat-label">pacientes</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">
+              <span data-count="18">18</span>
+            </div>
+            <div class="stat-label">años de trayectoria</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">
+              <span data-count="10">10</span>
+            </div>
+            <div class="stat-label">especialidades</div>
+          </div>
+        </div>
+
+        <div class="hero-actions reveal" data-delay="4">
+          <a class="btn btn-wa" href="https://wa.me/5492616848730" target="_blank" rel="noopener noreferrer">
+            <svg class="icon-wa" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 0 5.4 0 12a11.9 11.9 0 0 0 1.6 6L0 24l6.3-1.6A11.9 11.9 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5zM12 22c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7.9.9-3.6-.2-.4A10 10 0 0 1 2 12C2 6.5 6.5 2 12 2s10 4.5 10 10-4.5 10-10 10zm5.5-7.5c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.1.2-.3.2-.6.1A7.6 7.6 0 0 1 9 11.6c-.2-.3 0-.5.2-.6.1-.1.3-.3.4-.5.1-.1.2-.3.1-.5 0-.2-.7-1.7-.9-2.3-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.5c.1.2 1.8 2.7 4.3 3.8.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.5.2-1 .1-1.1-.1-.1-.3-.2-.6-.3z" fill="currentColor"/></svg>
+            Pedí tu turno por WhatsApp
+          </a>
+          <a class="btn btn-outline" href="#servicios">Conocé nuestros servicios</a>
+        </div>
+      </div>
+
+      <!-- Image -->
+      <div class="hero-visual reveal-right" data-delay="2">
+        <div class="hero-img-wrap">
+          <img
+            class="hero-img"
+            src="assets/img/lab-microscope.jpg"
+            alt="Profesional de laboratorio trabajando con microscopio"
+            fetchpriority="high"
+            loading="eager"
+            decoding="sync"
+          >
+        </div>
+        <!-- Floating badge -->
+        <div class="hero-float-badge" aria-hidden="true">
+          <div class="hero-float-badge-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg>
+          </div>
+          <div class="hero-float-badge-text">
+            <strong>Resultado Online</strong>
+            <small>Recibís tu resultado al instante</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wave divider: hero → nosotras -->
+  <div class="section-wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,40 C360,80 720,0 1080,40 C1260,60 1380,30 1440,20 L1440,60 L0,60 Z" fill="#FEF6EB"/>
+    </svg>
+  </div>
+
+  <!-- ── NOSOTRAS ─────────────────────────────────────────────── -->
+  <section class="nosotras" id="nosotras" aria-label="Nuestra historia">
+    <div class="nosotras-blob" aria-hidden="true"></div>
+    <!-- Hélice de ADN — recurso vectorial de marca -->
+    <div class="brand-deco brand-dna" aria-hidden="true">
+      <svg viewBox="0 0 50 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M5,0 C30,16 30,34 5,50 C30,66 30,84 5,100 C30,116 30,134 5,150" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M45,0 C20,16 20,34 45,50 C20,66 20,84 45,100 C20,116 20,134 45,150" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <line x1="5" y1="0" x2="45" y2="0" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="21" y1="25" x2="29" y2="25" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="5" y1="50" x2="45" y2="50" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="21" y1="75" x2="29" y2="75" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="5" y1="100" x2="45" y2="100" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="21" y1="125" x2="29" y2="125" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="5" y1="150" x2="45" y2="150" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+    </div>
+    <!-- Lupa — recurso vectorial de marca -->
+    <div class="brand-deco brand-lupa" aria-hidden="true">
+      <svg viewBox="0 0 60 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="2"/>
+        <line x1="38" y1="42" x2="56" y2="64" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="18" cy="18" r="6" stroke="currentColor" stroke-width="1" opacity="0.35"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="nosotras-content">
+        <p class="label nosotras-tag reveal">Nuestra historia</p>
+        <h2 class="nosotras-title reveal" data-delay="1">
+          Dos mujeres.<br>
+          Una <em>misión</em> compartida.
+        </h2>
+        <div class="nosotras-body">
+          <p class="reveal" data-delay="2">
+            Bellsar nació de la amistad y la vocación de dos bioquímicas mendocinas:
+            <strong>Analía Belelli</strong> y <strong>Cecilia Sarmiento</strong>.
+            El nombre del laboratorio es la unión de sus apellidos — un símbolo de lo que construyeron juntas.
+          </p>
+          <p class="reveal" data-delay="3">
+            Fundaron Bellsar hace 18 años con una convicción simple pero poderosa: que un resultado de laboratorio
+            no es solo un número, sino parte de la historia de salud de una persona.
+            Esa convicción guía cada análisis que realizamos hoy.
+          </p>
+          <p class="reveal" data-delay="4">
+            En todo este tiempo, más de 100.000 pacientes eligieron Bellsar para acompañar su salud —
+            desde controles de rutina hasta estudios especializados.
+            Y nosotras seguimos acá, en Rivadavia 412, con el mismo compromiso de siempre.
+          </p>
+
+          <div class="nosotras-origin reveal" data-delay="5">
+            <p>
+              "Bell" de Belelli. "Sar" de Sarmiento. Un nombre que lleva adentro la historia de quienes lo crearon.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="nosotras-visual reveal-right" data-delay="2">
+        <div class="nosotras-img-wrap">
+          <img
+            class="nosotras-img"
+            src="assets/img/nosotras.jpg"
+            alt="Profesional de laboratorio realizando análisis clínico"
+            loading="lazy"
+            decoding="async"
+          >
+          <div class="nosotras-img-badge">18 años &amp; contando</div>
+        </div>
+        <div class="nosotras-blob-shape" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICIOS ────────────────────────────────────────────── -->
+  <section class="servicios" id="servicios" aria-label="Nuestros servicios">
+    <div class="servicios-amarillo-blob" aria-hidden="true"></div>
+    <!-- Tubo de ensayo — recurso vectorial de marca -->
+    <div class="brand-deco brand-tubo" aria-hidden="true">
+      <svg viewBox="0 0 30 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M9,4 L9,64 Q9,80 15,80 Q21,80 21,64 L21,4" stroke="currentColor" stroke-width="2"/>
+        <line x1="6" y1="4" x2="24" y2="4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M9,57 L9,64 Q9,80 15,80 Q21,80 21,64 L21,57 Z" fill="var(--rojo)" opacity="0.65"/>
+        <circle cx="13" cy="53" r="1.5" fill="var(--rojo)" opacity="0.45"/>
+        <circle cx="17" cy="48" r="1" fill="var(--rojo)" opacity="0.35"/>
+      </svg>
+    </div>
+    <!-- Matraz con líquido amarillo — recurso vectorial de marca -->
+    <div class="brand-deco brand-matraz-s" aria-hidden="true">
+      <svg viewBox="0 0 60 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20,4 L20,26 L4,70 L56,70 L40,26 L40,4 Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+        <rect x="16" y="2" width="28" height="5" rx="2.5" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="22" y1="12" x2="38" y2="12" stroke="currentColor" stroke-width="1.2"/>
+        <line x1="22" y1="19" x2="38" y2="19" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M9,52 L4,70 L56,70 L51,52 Z" fill="var(--amarillo)" opacity="0.55"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <header class="servicios-header reveal">
+        <p class="label">Especialidades</p>
+        <h2 class="servicios-title">Lo que hacemos</h2>
+        <p class="servicios-sub">
+          Diez especialidades bajo el mismo techo. Resultados precisos,
+          metodología de vanguardia, entrega rápida.
+        </p>
+      </header>
+
+      <div class="servicios-grid" role="list">
+
+        <!-- 1 — Hematología -->
+        <article class="servicio-card" role="listitem">
+          <div class="servicio-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2c0 0-8 7.5-8 12a8 8 0 0016 0c0-4.5-8-12-8-12z"/><circle cx="12" cy="17" r="2" fill="currentColor" opacity="0.5"/></svg>
+          </div>
+          <h3 class="servicio-nombre">Hematología</h3>
+          <p class="servicio-desc">Análisis de los componentes de la sangre: hemograma, glóbulos rojos, plaquetas y coagulación.</p>
+        </article>
+
+        <!-- 2 — Bioquímica Clínica -->
+        <article class="servicio-card" role="listitem">
+          <div class="servicio-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M6 3h12M10 3v5L4 18a2 2 0 001.8 3h12.4A2 2 0 0020 18L14 8V3"/><line x1="6.5" y1="15" x2="17.5" y2="15" stroke-width="1.8"/></svg>
+          </div>
+          <h3 class="servicio-nombre">Bioquímica Clínica</h3>
+          <p class="servicio-desc">Glucosa, colesterol, función renal y hepática, y otros parámetros del metabolismo.</p>
+        </article>
+
+        <!-- 3 — Endocrinología -->
+        <article class="servicio-card" role="listitem">
+          <div class="servicio-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 9V3M9.5 10.5L5 6M9 12H3M9.5 13.5L5 18M12 15v6M14.5 13.5L19 18M15 12h6M14.5 10.5L19 6"/></svg>
+          </div>
+          <h3 class="servicio-nombre">Endocrinología</h3>
+          <p class="servicio-desc">Evaluación de hormonas y glándulas: tiroides, cortisol, insulina, función reproductiva.</p>
+        </article>
+
+        <!-- 4 — Serología e Infectología -->
+        <article class="servicio-card" role="listitem">
+          <div class="servicio-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2l8 3v7c0 5-3.5 9.7-8 11C7.5 21.7 4 17 4 12V5l8-3z"/><path d="M9 12l2 2 4-4" stroke-width="2"/></svg>
+          </div>
+          <h3 class="servicio-nombre">Serología e Infectología</h3>
+          <p class="servicio-desc">Detección de anticuerpos e infecciones: HIV, hepatitis, sífilis, Chagas y más.</p>
+        </article>
+
+        <!-- 5 — Inmunología y Alergia -->
+        <article class="servicio-card" role="listitem">
+          <div class="servicio-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 14v8M12 14L5 7M12 14L19 7"/><circle cx="12" cy="14" r="2" fill="currentColor" opacity="0.4"/><path d="M8.5 10L5 7 2 5M15.5 10L19 7 22 5"/></svg>
+          </div>
+          <h3 class="servicio-nombre">Inmunología y Alergia</h3>
+          <p class="servicio-desc">Estudio del sistema inmunitario y respuestas alérgicas mediante determinación de anticuerpos.</p>
+        </article>
+
+        <!-- 6 — Uroanálisis -->
+        <article class="servicio-card" role="listitem">
+          <div class="servicio-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="18" rx="3"/><line x1="7" y1="10" x2="17" y2="10"/><rect x="9" y="13" width="6" height="5" rx="1.5" fill="currentColor" opacity="0.4"/></svg>
+          </div>
+          <h3 class="servicio-nombre">Uroanálisis</h3>
+          <p class="servicio-desc">Análisis completo de orina para evaluar la función renal y detectar infecciones urinarias.</p>
+        </article>
+
+        <!-- 7 — Bacteriología -->
+        <article class="servicio-card" role="listitem">
+          <div class="servicio-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="8" r="1.5" fill="currentColor" opacity="0.5"/><circle cx="12" cy="16" r="1.5" fill="currentColor" opacity="0.5"/><circle cx="8" cy="12" r="1.5" fill="currentColor" opacity="0.5"/><circle cx="16" cy="12" r="1.5" fill="currentColor" opacity="0.5"/></svg>
+          </div>
+          <h3 class="servicio-nombre">Bacteriología</h3>
+          <p class="servicio-desc">Identificación de bacterias en muestras de orina, sangre, secreciones y otros fluidos.</p>
+        </article>
+
+        <!-- 8 — Parasitología -->
+        <article class="servicio-card" role="listitem">
+          <div class="servicio-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20" stroke-width="2.5" stroke-linecap="round"/><circle cx="9" cy="9" r="2" fill="currentColor" opacity="0.3"/></svg>
+          </div>
+          <h3 class="servicio-nombre">Parasitología</h3>
+          <p class="servicio-desc">Detección de parásitos en materia fecal y otras muestras biológicas.</p>
+        </article>
+
+        <!-- 9 — Micología -->
+        <article class="servicio-card" role="listitem">
+          <div class="servicio-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 21c0-4 3-7 7-7s7 3 7 7"/><path d="M12 14V8"/><path d="M4 8c0-4.4 3.6-6 8-6s8 1.6 8 6"/><ellipse cx="12" cy="8" rx="8" ry="2.5" fill="currentColor" opacity="0.15"/></svg>
+          </div>
+          <h3 class="servicio-nombre">Micología</h3>
+          <p class="servicio-desc">Diagnóstico de hongos y micosis en piel, uñas y mucosas.</p>
+        </article>
+
+        <!-- 10 — Genética -->
+        <article class="servicio-card" role="listitem">
+          <div class="servicio-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 3c0 2 3 4 3 6S5 13 5 15s3 4 3 6M19 3c0 2-3 4-3 6s3 4 3 6-3 4-3 6"/><path d="M5 9h14M5 15h14" stroke-width="1.5"/></svg>
+          </div>
+          <h3 class="servicio-nombre">Genética</h3>
+          <p class="servicio-desc">Estudios cromosómicos y moleculares para diagnóstico hereditario y prenatal.</p>
+        </article>
+
+      </div><!-- /servicios-grid -->
+    </div>
+  </section>
+
+  <!-- Wave divider: servicios → porque -->
+  <div class="section-wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,20 C360,60 720,0 1080,30 C1260,45 1380,15 1440,0 L1440,60 L0,60 Z" fill="#166665"/>
+    </svg>
+  </div>
+
+  <!-- ── POR QUÉ ELEGIRNOS ────────────────────────────────────── -->
+  <section class="porque" id="porque" aria-label="Por qué elegirnos">
+    <div class="porque-blob" aria-hidden="true"></div>
+    <div class="porque-blob-2" aria-hidden="true"></div>
+    <!-- Microscopio — recurso vectorial de marca -->
+    <div class="brand-deco brand-microscopio" aria-hidden="true">
+      <svg viewBox="0 0 80 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M14,90 L66,90" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M20,90 Q14,90 12,84 L12,78 L68,78 L68,84 Q66,90 60,90" stroke="currentColor" stroke-width="2"/>
+        <rect x="35" y="46" width="10" height="32" rx="3" stroke="currentColor" stroke-width="2"/>
+        <path d="M40,48 L55,48" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <rect x="51" y="20" width="10" height="30" rx="3" stroke="currentColor" stroke-width="2"/>
+        <ellipse cx="56" cy="50" rx="6" ry="4" stroke="currentColor" stroke-width="1.5"/>
+        <rect x="22" y="44" width="28" height="6" rx="2" stroke="currentColor" stroke-width="2"/>
+        <rect x="37" y="8" width="6" height="20" rx="3" stroke="currentColor" stroke-width="2"/>
+        <ellipse cx="40" cy="8" rx="9" ry="4" stroke="currentColor" stroke-width="2"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <header class="porque-header reveal">
+        <p class="label">¿Por qué Bellsar?</p>
+        <h2 class="porque-title">Tres razones.<br>Muchas historias.</h2>
+        <p class="porque-sub">
+          Elegir dónde hacerse un análisis es elegir en quién confiás tu salud.
+          Acá explicamos por qué somos esa opción.
+        </p>
+      </header>
+
+      <div class="porque-grid">
+
+        <div class="porque-pillar reveal" data-delay="1">
+          <div class="porque-number" aria-hidden="true">18</div>
+          <div class="porque-pillar-content">
+            <h3 class="porque-pillar-title">Trayectoria</h3>
+            <p class="porque-pillar-text">
+              18 años en el mismo lugar, con las mismas bioquímicas, cuidando a las mismas familias.
+              En Mendoza, eso significa algo.
+            </p>
+          </div>
+        </div>
+
+        <div class="porque-pillar reveal" data-delay="2">
+          <div class="porque-number" aria-hidden="true">2</div>
+          <div class="porque-pillar-content">
+            <h3 class="porque-pillar-title">Equipo</h3>
+            <p class="porque-pillar-text">
+              Fundado y dirigido por bioquímicas profesionales que conocen a sus pacientes por el nombre,
+              no solo por el número de orden.
+            </p>
+          </div>
+        </div>
+
+        <div class="porque-pillar reveal" data-delay="3">
+          <div class="porque-number" aria-hidden="true">
+            <span data-count="100000" aria-label="cien mil">100k</span>
+          </div>
+          <div class="porque-pillar-content">
+            <h3 class="porque-pillar-title">Confianza</h3>
+            <p class="porque-pillar-text">
+              Más de 100.000 análisis dicen que los resultados de Bellsar son confiables.
+              Y los pacientes que vuelven, también.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Wave divider: porque → contacto -->
+  <div class="section-wave" aria-hidden="true" style="background: var(--bg);">
+    <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,0 C360,50 720,10 1080,40 C1260,55 1380,20 1440,30 L1440,0 Z" fill="#166665"/>
+    </svg>
+  </div>
+
+  <!-- ── CONTACTO ──────────────────────────────────────────────── -->
+  <section class="contacto" id="contacto" aria-label="Contacto y ubicación">
+    <div class="contacto-blob" aria-hidden="true"></div>
+    <!-- Vaso de precipitados — recurso vectorial de marca -->
+    <div class="brand-deco brand-beaker" aria-hidden="true">
+      <svg viewBox="0 0 60 78" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10,6 L10,64 Q10,72 18,72 L42,72 Q50,72 50,64 L50,6" stroke="currentColor" stroke-width="2"/>
+        <path d="M7,6 Q7,2 10,2 L50,2 Q53,2 53,6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M4,8 Q7,5 10,8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M10,42 L10,64 Q10,72 18,72 L42,72 Q50,72 50,64 L50,42 Z" fill="var(--teal)" opacity="0.28"/>
+        <line x1="12" y1="18" x2="22" y2="18" stroke="currentColor" stroke-width="1.2"/>
+        <line x1="12" y1="28" x2="26" y2="28" stroke="currentColor" stroke-width="1.2"/>
+        <line x1="12" y1="38" x2="22" y2="38" stroke="currentColor" stroke-width="1.2"/>
+      </svg>
+    </div>
+    <!-- ADN chico — recurso vectorial de marca -->
+    <div class="brand-deco brand-dna-sm" aria-hidden="true">
+      <svg viewBox="0 0 50 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M5,0 C30,16 30,34 5,50 C30,66 30,84 5,100" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M45,0 C20,16 20,34 45,50 C20,66 20,84 45,100" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <line x1="5" y1="0" x2="45" y2="0" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="21" y1="25" x2="29" y2="25" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="5" y1="50" x2="45" y2="50" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="21" y1="75" x2="29" y2="75" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="5" y1="100" x2="45" y2="100" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <header class="contacto-header reveal">
+        <p class="label">¿Dónde estamos?</p>
+        <h2 class="contacto-title">Visitanos o escribinos,<br>lo que te sea más fácil.</h2>
+      </header>
+
+      <div class="contacto-grid">
+
+        <!-- Mapa -->
+        <div class="mapa-wrap reveal-left">
+          <iframe
+            src="https://maps.google.com/maps?q=Rivadavia+412,+Mendoza,+Argentina&output=embed"
+            loading="lazy"
+            title="Ubicación de Bellsar Laboratorio en Mendoza"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <!-- Info -->
+        <div class="contacto-info reveal-right" data-delay="1">
+
+          <div class="info-block">
+            <p class="info-block-label">Dirección</p>
+            <p class="info-block-value">Rivadavia 412</p>
+            <p class="info-block-sub">Mendoza Capital, Argentina</p>
+          </div>
+
+          <div class="info-block">
+            <p class="info-block-label">WhatsApp</p>
+            <a class="info-link" href="https://wa.me/5492616848730" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3.1-8.7A2 2 0 014.1 2h3a2 2 0 012 1.7 13 13 0 00.7 2.8 2 2 0 01-.4 2.1l-1.3 1.3a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.5 13 13 0 002.8.7A2 2 0 0122 16.9z"/></svg>
+              +54 261 684-8730
+            </a>
+          </div>
+
+          <div class="info-block">
+            <p class="info-block-label">Instagram</p>
+            <a class="info-link" href="https://www.instagram.com/laboratorio.bellsar" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.4a4 4 0 11-8 0 4 4 0 018 0z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>
+              @laboratorio.bellsar
+            </a>
+          </div>
+
+          <div class="contacto-wa-block">
+            <p>
+              La forma más rápida de pedir un turno es por WhatsApp.
+              Respondemos durante el horario de atención, de lunes a viernes.
+            </p>
+            <a class="btn btn-wa" href="https://wa.me/5492616848730" target="_blank" rel="noopener noreferrer">
+              <svg class="icon-wa" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 0 5.4 0 12a11.9 11.9 0 0 0 1.6 6L0 24l6.3-1.6A11.9 11.9 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5zM12 22c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7.9.9-3.6-.2-.4A10 10 0 0 1 2 12C2 6.5 6.5 2 12 2s10 4.5 10 10-4.5 10-10 10zm5.5-7.5c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.1.2-.3.2-.6.1A7.6 7.6 0 0 1 9 11.6c-.2-.3 0-.5.2-.6.1-.1.3-.3.4-.5.1-.1.2-.3.1-.5 0-.2-.7-1.7-.9-2.3-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.5c.1.2 1.8 2.7 4.3 3.8.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.5.2-1 .1-1.1-.1-.1-.3-.2-.6-.3z" fill="currentColor"/></svg>
+              Escribinos por WhatsApp
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main><!-- /main -->
+
+<!-- ════════════════════════════════════════════════════════════
+     FOOTER
+     ════════════════════════════════════════════════════════════ -->
+<footer class="footer" aria-label="Pie de página">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Logo + tagline -->
+      <div class="footer-logo-col">
+        <div class="footer-logo-text">
+          <span class="footer-logo-bell">Be</span><span style="color:#6BC6BD;filter:brightness(1.5)">ll</span><span class="footer-logo-sar">sar</span>
+        </div>
+        <span class="footer-logo-sub">laboratorio de análisis clínicos</span>
+        <p class="footer-tagline">18 años cuidando tu salud en Mendoza. Resultados confiables, atención humana.</p>
+      </div>
+
+      <!-- Nav links -->
+      <nav class="footer-nav-col" aria-label="Navegación footer">
+        <p class="footer-nav-title">Navegación</p>
+        <ul class="footer-nav-list" role="list">
+          <li><a class="footer-nav-link" href="#inicio">Inicio</a></li>
+          <li><a class="footer-nav-link" href="#nosotras">Nosotras</a></li>
+          <li><a class="footer-nav-link" href="#servicios">Servicios</a></li>
+          <li><a class="footer-nav-link" href="#porque">¿Por qué elegirnos?</a></li>
+          <li><a class="footer-nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <!-- Contact info -->
+      <div class="footer-contact-col">
+        <p class="footer-nav-title">Contacto</p>
+        <ul class="footer-nav-list" role="list">
+          <li>
+            <a class="footer-nav-link" href="https://wa.me/5492616848730" target="_blank" rel="noopener noreferrer">
+              WhatsApp: +54 261 684-8730
+            </a>
+          </li>
+          <li>
+            <a class="footer-nav-link" href="https://www.instagram.com/laboratorio.bellsar" target="_blank" rel="noopener noreferrer">
+              Instagram: @laboratorio.bellsar
+            </a>
+          </li>
+          <li>
+            <span class="footer-nav-link">Rivadavia 412, Mendoza</span>
+          </li>
+        </ul>
+      </div>
+
+    </div><!-- /footer-grid -->
+
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2026 Bellsar Laboratorio de Análisis Clínicos. Todos los derechos reservados.</p>
+      <a class="footer-credits-link" href="creditos.html">Créditos fotográficos →</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ════════════════════════════════════════════════════════════
+     FAB WhatsApp
+     ════════════════════════════════════════════════════════════ -->
+<a
+  class="fab-wa"
+  href="https://wa.me/5492616848730"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Contactar por WhatsApp"
+  title="Pedí tu turno por WhatsApp"
+>
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 0 5.4 0 12a11.9 11.9 0 0 0 1.6 6L0 24l6.3-1.6A11.9 11.9 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5zM12 22c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7.9.9-3.6-.2-.4A10 10 0 0 1 2 12C2 6.5 6.5 2 12 2s10 4.5 10 10-4.5 10-10 10zm5.5-7.5c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.1.2-.3.2-.6.1A7.6 7.6 0 0 1 9 11.6c-.2-.3 0-.5.2-.6.1-.1.3-.3.4-.5.1-.1.2-.3.1-.5 0-.2-.7-1.7-.9-2.3-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.5c.1.2 1.8 2.7 4.3 3.8.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.5.2-1 .1-1.1-.1-.1-.3-.2-.6-.3z"/>
+  </svg>
+</a>
+
+<!-- Scripts — defer + IIFE pattern (no ES modules) -->
+<script defer src="lib/gsap.min.js?v=20260514"></script>
+<script defer src="lib/ScrollTrigger.min.js?v=20260514"></script>
+<script defer src="lib/manifest.js?v=20260514"></script>
+<script defer src="main.js?v=20260514"></script>
+
+</body>
+</html>

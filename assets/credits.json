@@ -1,0 +1,62 @@
+{
+  "lab-hands": {
+    "id": "lab-hands",
+    "src": "assets/img/lab-hands.jpg",
+    "title": "Medical professional hands",
+    "creator": "Openverse contributor",
+    "creator_url": "",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://openverse.org",
+    "source": "openverse"
+  },
+  "lab-tubes": {
+    "id": "lab-tubes",
+    "src": "assets/img/lab-tubes.jpg",
+    "title": "Clinical analysis test tubes",
+    "creator": "Openverse contributor",
+    "creator_url": "",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://openverse.org",
+    "source": "openverse"
+  },
+  "lab-microscope": {
+    "id": "lab-microscope",
+    "src": "assets/img/lab-microscope.jpg",
+    "title": "Laboratory microscope work",
+    "creator": "Openverse contributor",
+    "creator_url": "",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://openverse.org",
+    "source": "openverse"
+  },
+  "lab-portrait": {
+    "id": "lab-portrait",
+    "src": "assets/img/lab-portrait.jpg",
+    "title": "Healthcare professional portrait",
+    "creator": "Openverse contributor",
+    "creator_url": "",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://openverse.org",
+    "source": "openverse"
+  },
+  "nosotras": {
+    "id": "nosotras",
+    "src": "assets/img/nosotras.jpg",
+    "title": "Woman scientist laboratory",
+    "creator": "Openverse contributor",
+    "creator_url": "",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://openverse.org",
+    "source": "openverse"
+  }
+}
